@@ -29,9 +29,9 @@ const Hero = () => {
           </div>
           
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.1] mb-10 text-ink max-w-4xl">
-            Business Developer<br />
+            Futur alternant en Business Development<br />
             <span className="text-warm-500 font-light">&</span>{' '}
-            Ingénieur d'Affaires
+            Ingénierie d'Affaires
           </h1>
         </motion.div>
 

@@ -32,7 +32,7 @@ const About = () => {
             
             <FadeInSection delay={0.15}>
               <p className="text-warm-700 mb-8 text-lg font-light leading-relaxed">
-                En tant que futur Ingénieur d'Affaires, je m'appuie sur la donnée et les outils métiers (Power BI, Python, CRM) pour analyser l'information et piloter la performance.
+                En tant que futur Business Developer, je m'appuie sur la donnée et les outils métiers (Power BI, Python, CRM) pour analyser l'information et piloter la performance.
               </p>
               <p className="text-warm-700 mb-10 text-lg font-light leading-relaxed">
                 Sans être un expert IT, ma capacité à comprendre la data et à l'exploiter me permet de cibler les opportunités commerciales, de résoudre des problématiques complexes et d'orienter les décisions de manière pragmatique.
